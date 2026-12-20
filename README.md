@@ -21,7 +21,7 @@ The **[pdfcipher](https://github.com/jamescherti/pdfcipher)** command-line tool 
 
 ## Requirements
 
-- Python 3.10 or later
+- Python 3.11 or later
 - The [qpdf](https://github.com/qpdf/qpdf) command-line tool
 
 ## Installation
